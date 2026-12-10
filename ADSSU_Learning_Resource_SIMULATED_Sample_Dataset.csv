@@ -1,0 +1,301 @@
+﻿Respondent_Code,College,Program,Year_Level,Printed_Textbooks_Usage,Printed_Textbooks_Preference,Printed_Textbooks_Importance,Printed_Textbooks_Accessibility,Printed_Modules_Usage,Printed_Modules_Preference,Printed_Modules_Importance,Printed_Modules_Accessibility,PDF_Modules_Usage,PDF_Modules_Preference,PDF_Modules_Importance,PDF_Modules_Accessibility,E_Books_Usage,E_Books_Preference,E_Books_Importance,E_Books_Accessibility,Online_Articles_Usage,Online_Articles_Preference,Online_Articles_Importance,Online_Articles_Accessibility,Video_Lessons_Usage,Video_Lessons_Preference,Video_Lessons_Importance,Video_Lessons_Accessibility,Online_Learning_Platforms_Usage,Online_Learning_Platforms_Preference,Online_Learning_Platforms_Importance,Online_Learning_Platforms_Accessibility,Digital_Presentations_Usage,Digital_Presentations_Preference,Digital_Presentations_Importance,Digital_Presentations_Accessibility,Learning_Purposes,Main_Challenges,Suggested_Improvements
+S0001,College of Agriculture,BSA Horti,4th Year,3,5,3,4,3,4,5,3,3,3,5,4,3,2,3,3,2,4,4,4,3,4,5,4,4,4,3,3,3,2,3,4,Completing assignments,Limited device availability,Better internet access
+S0002,College of Business Administration,BS Entrep,4th Year,2,2,4,4,4,2,3,3,3,3,3,2,2,3,3,5,4,3,4,3,4,3,4,4,4,3,3,3,3,2,4,4,Reviewing lessons,Limited internet access,More printed materials
+S0003,College of Engineering and Industrial Technology,BSABE,2nd Year,3,4,4,4,3,3,5,5,3,4,3,3,4,3,4,3,3,4,3,2,2,5,3,3,3,2,5,4,2,3,5,3,Research,Limited internet access,More access to library resources
+S0004,College of Agriculture,BSA AnSci,1st Year,3,3,4,3,3,3,3,5,3,4,5,3,1,3,4,2,4,4,4,4,4,3,4,4,3,3,4,2,3,4,4,3,Reviewing lessons,Lack of available materials,More digital resources
+S0005,College of Computing and Information Sciences,BSIT,4th Year,2,2,4,3,3,3,5,2,2,3,4,4,3,3,5,2,3,3,5,1,3,3,5,2,3,3,5,2,3,3,4,3,Learning new topics,No major challenges,More access to library resources
+S0006,College of Agriculture,DIFT,3rd Year,4,4,4,5,3,5,5,4,4,4,5,5,2,4,5,3,4,4,4,3,5,5,5,4,4,5,4,4,5,4,4,4,Reviewing lessons,No major challenges,Better internet access
+S0007,College of Agriculture,BSAF,2nd Year,4,3,3,3,4,2,4,3,2,3,4,4,2,3,5,3,1,3,3,2,3,3,4,3,5,3,3,3,3,2,3,2,Reviewing lessons,Limited internet access,More access to library resources
+S0008,College of Arts and Sciences,BSES,3rd Year,1,2,4,2,1,3,4,3,3,4,5,3,4,3,5,3,1,4,4,4,1,3,4,3,2,4,3,3,3,3,4,2,Reviewing lessons,Cost of resources,More study spaces
+S0009,College of Computing and Information Sciences,BSIS,4th Year,4,2,3,4,3,4,3,3,1,5,4,3,3,4,4,2,4,3,5,2,2,2,3,4,3,4,3,4,2,4,4,5,Completing assignments,Cost of resources,Better internet access
+S0010,College of Engineering and Industrial Technology,BSABE,1st Year,3,2,3,5,4,3,5,3,4,3,4,1,3,3,5,4,3,4,4,4,2,3,3,3,3,3,4,2,3,4,4,2,Learning new topics,Lack of available materials,More access to library resources
+S0011,College of Engineering and Industrial Technology,BIT-HVRAC,4th Year,3,3,4,2,1,2,4,4,3,5,5,4,3,3,4,2,3,3,5,2,1,2,4,3,3,3,5,3,3,4,3,2,Preparing for examinations,Limited device availability,More digital resources
+S0012,College of Engineering and Industrial Technology,BSCE,2nd Year,5,5,5,3,4,4,5,3,4,5,4,4,4,3,3,4,4,4,5,3,4,3,4,5,3,5,4,4,4,5,4,4,Preparing for examinations,Lack of available materials,More study spaces
+S0013,College of Engineering and Industrial Technology,BIT-WAFT,4th Year,5,3,4,2,2,5,4,4,3,4,4,4,4,4,4,1,2,3,5,3,3,3,5,3,2,3,4,2,4,5,3,5,Preparing for examinations,Limited internet access,More study spaces
+S0014,College of Teacher Education,BSEd Eng,1st Year,3,3,3,4,4,4,4,3,2,2,4,5,2,3,3,3,2,4,4,3,3,4,5,3,4,4,3,3,4,2,4,5,Reviewing lessons,No major challenges,More digital resources
+S0015,College of Engineering and Industrial Technology,BIT-HVRAC,2nd Year,4,5,5,5,4,4,4,3,4,4,3,3,4,4,5,5,4,4,4,4,4,5,3,4,5,4,5,4,4,5,5,4,Research,Limited internet access,Better internet access
+S0016,College of Business Administration,BS Entrep,4th Year,3,2,5,5,3,2,5,2,3,4,3,3,2,3,4,1,3,4,3,3,2,4,4,4,3,3,4,3,3,3,4,4,Research,Limited device availability,More printed materials
+S0017,College of Computing and Information Sciences,BSIT,5th Year,3,2,4,3,2,3,4,2,3,3,5,3,1,3,4,2,1,5,3,2,1,3,5,2,4,5,4,3,3,4,5,3,Completing assignments,Limited internet access,Better internet access
+S0018,College of Business Administration,BS Entrep,5th Year,5,3,5,4,4,4,4,3,5,4,4,3,3,4,4,3,4,4,5,4,4,5,3,3,5,4,5,4,5,5,4,4,Research,No major challenges,Better internet access
+S0019,College of Engineering and Industrial Technology,BSCE,3rd Year,3,3,5,3,3,3,4,1,3,2,4,4,2,3,4,2,2,4,5,2,2,2,5,2,3,3,5,2,2,3,4,4,Learning new topics,Lack of available materials,Better internet access
+S0020,College of Agriculture,DIFT,1st Year,3,4,5,3,3,4,4,4,3,3,5,4,4,4,4,3,3,3,4,3,3,2,4,2,4,2,2,3,3,2,5,4,Preparing for examinations,Limited internet access,More printed materials
+S0021,College of Teacher Education,ABEL,2nd Year,5,5,4,5,5,3,5,3,5,5,5,4,4,4,5,4,4,4,4,4,4,4,1,4,4,4,5,4,5,5,4,4,Reviewing lessons,Cost of resources,More digital resources
+S0022,College of Computing and Information Sciences,BSIS,4th Year,2,2,3,3,4,5,3,4,3,3,4,3,2,2,4,4,4,3,3,3,3,5,4,2,4,3,4,2,4,3,5,4,Preparing for examinations,Limited device availability,No suggestion
+S0023,College of Agriculture,BSA Agron,2nd Year,3,4,4,2,2,4,4,4,5,2,4,2,4,2,5,5,2,3,5,2,4,5,4,4,2,4,3,3,5,3,2,4,Preparing for examinations,Lack of available materials,More printed materials
+S0024,College of Agriculture,BSA AnSci,5th Year,5,3,4,2,5,5,4,4,5,4,3,5,4,5,5,4,5,3,5,3,5,3,5,4,4,4,4,4,4,4,4,5,Research,Limited device availability,More digital resources
+S0025,College of Teacher Education,BTLEd HE,2nd Year,2,3,5,3,1,5,5,1,4,2,4,4,2,4,3,2,3,3,4,1,3,4,3,3,4,3,4,2,2,2,4,2,Reviewing lessons,Limited internet access,More digital resources
+S0026,College of Agriculture,BSAF,1st Year,4,4,4,5,3,3,5,4,4,3,5,5,5,5,4,4,3,4,4,4,4,3,4,4,5,5,5,3,4,4,5,5,Completing assignments,Limited internet access,Better internet access
+S0027,College of Computing and Information Sciences,BSIS,3rd Year,2,3,4,3,2,3,4,2,2,5,4,2,2,2,4,2,2,3,5,3,2,2,4,2,2,3,4,1,2,3,4,4,Completing assignments,No major challenges,More printed materials
+S0028,College of Computing and Information Sciences,BSIT,2nd Year,4,4,4,3,4,5,4,3,4,5,5,3,5,4,4,4,5,5,5,5,3,4,4,4,5,4,5,3,4,5,4,3,Completing assignments,Limited device availability,Better internet access
+S0029,College of Arts and Sciences,BS Bio,2nd Year,5,4,5,4,3,3,3,4,4,4,3,5,5,3,5,4,4,4,3,5,4,4,3,5,4,4,5,3,5,4,5,4,Research,Lack of available materials,More printed materials
+S0030,College of Arts and Sciences,BSAM,1st Year,3,4,5,4,5,4,4,4,4,4,5,5,4,5,4,4,5,5,4,4,5,5,4,5,5,4,3,3,4,4,5,3,Research,Limited internet access,Better internet access
+S0031,College of Teacher Education,BEEd,3rd Year,4,3,3,4,4,4,3,4,3,4,4,4,5,4,4,3,4,3,5,3,4,5,5,4,4,4,4,3,5,5,3,4,Research,No major challenges,Better internet access
+S0032,College of Teacher Education,ABEL,4th Year,2,3,4,3,3,3,4,2,3,3,4,3,2,2,2,1,2,4,5,4,2,4,5,1,4,2,4,2,2,3,5,3,Preparing for examinations,No major challenges,Better internet access
+S0033,College of Arts and Sciences,BS Bio,1st Year,1,3,3,3,2,3,4,2,3,4,3,3,2,3,4,2,2,2,4,3,3,3,3,3,3,4,3,4,4,3,5,4,Research,Lack of available materials,Better internet access
+S0034,College of Computing and Information Sciences,BSIT,1st Year,5,5,5,5,3,5,5,4,4,4,5,3,3,3,4,5,5,5,4,5,4,4,5,3,5,5,5,4,3,5,4,5,Completing assignments,Limited internet access,Better internet access
+S0035,College of Computing and Information Sciences,BSIS,1st Year,5,4,4,3,2,3,5,3,5,5,4,4,4,4,4,5,2,5,4,4,4,4,4,4,5,4,4,4,3,4,5,5,Learning new topics,Lack of available materials,Better internet access
+S0036,College of Engineering and Industrial Technology,BIT-WAFT,3rd Year,3,4,5,4,4,4,4,4,5,4,4,4,3,4,3,3,4,4,5,4,5,4,3,3,4,3,4,4,5,4,5,5,Completing assignments,Cost of resources,More digital resources
+S0037,College of Engineering and Industrial Technology,BSABE,4th Year,1,3,3,2,3,4,5,3,3,2,5,2,2,2,4,3,2,3,4,2,2,4,4,2,2,4,3,2,2,3,5,2,Preparing for examinations,Limited internet access,More access to library resources
+S0038,College of Agriculture,BS Agrib,3rd Year,4,4,5,5,4,4,5,4,5,5,5,4,3,4,4,4,5,3,5,4,4,4,3,5,4,4,4,3,5,4,3,4,Research,No major challenges,More digital resources
+S0039,College of Agriculture,BS Agrib,4th Year,3,5,5,4,5,4,4,5,4,5,3,5,5,4,4,3,4,4,5,4,5,3,5,3,4,4,3,2,4,4,4,3,Learning new topics,Lack of available materials,More digital resources
+S0040,College of Arts and Sciences,BSAM,4th Year,4,5,3,4,3,4,5,5,5,4,3,3,4,5,5,3,4,5,5,3,4,4,4,4,5,4,4,5,5,5,5,4,Preparing for examinations,Lack of available materials,More printed materials
+S0041,College of Teacher Education,BSEd Sci,3rd Year,4,5,5,4,4,5,5,4,2,4,4,5,2,4,5,4,3,3,4,5,5,4,4,3,2,5,5,4,5,5,4,5,Research,Lack of available materials,Better internet access
+S0042,College of Teacher Education,BSEd Sci,4th Year,4,5,3,5,4,4,4,4,5,5,5,4,4,4,5,4,3,3,4,5,4,4,5,5,4,3,4,4,5,4,3,4,Research,Lack of available materials,More digital resources
+S0043,College of Teacher Education,BTLEd AFA,2nd Year,3,4,5,3,2,3,5,2,3,3,4,2,1,4,5,2,2,3,5,4,1,4,5,2,2,3,4,3,3,5,4,3,Research,Limited internet access,Better internet access
+S0044,College of Computing and Information Sciences,BSIS,4th Year,4,4,5,4,5,4,4,4,5,5,4,4,4,4,5,3,5,4,3,1,4,5,5,3,5,5,4,4,4,3,5,3,Learning new topics,No major challenges,More access to library resources
+S0045,College of Computing and Information Sciences,BSIT,4th Year,2,2,5,3,3,3,2,2,3,4,5,2,3,1,4,2,2,4,4,3,3,3,3,2,4,2,4,2,4,2,3,3,Completing assignments,Lack of available materials,More printed materials
+S0046,College of Arts and Sciences,BSAM,3rd Year,3,5,4,2,3,3,3,4,3,3,5,4,2,2,4,2,1,4,3,3,2,4,5,3,2,3,5,2,3,3,5,2,Completing assignments,No major challenges,Better internet access
+S0047,College of Teacher Education,BSEd Sci,2nd Year,4,3,5,3,3,3,4,3,3,4,4,2,2,2,4,3,2,3,5,4,3,3,4,3,2,3,4,3,3,3,5,4,Preparing for examinations,No major challenges,More access to library resources
+S0048,College of Computing and Information Sciences,BSIS,1st Year,4,4,5,5,2,4,3,4,4,4,5,4,2,5,5,3,5,4,5,3,3,4,5,4,5,4,4,4,5,4,4,5,Preparing for examinations,Limited internet access,More digital resources
+S0049,College of Teacher Education,BTLEd AFA,2nd Year,3,3,5,3,3,2,5,2,2,2,3,2,2,2,5,3,4,4,5,2,2,3,5,3,3,3,3,2,4,3,4,3,Preparing for examinations,Limited internet access,Better internet access
+S0050,College of Agriculture,BSA Horti,2nd Year,4,5,3,4,4,5,3,4,3,4,5,3,4,4,4,5,4,3,4,3,5,5,4,3,3,4,5,4,4,5,4,5,Learning new topics,Lack of available materials,More access to library resources
+S0051,College of Teacher Education,BTLEd AFA,1st Year,5,3,4,4,5,4,5,4,5,2,5,2,4,4,4,3,5,5,5,3,2,3,4,5,4,5,4,5,5,4,3,3,Completing assignments,No major challenges,More study spaces
+S0052,College of Arts and Sciences,BSES,2nd Year,3,3,4,4,3,3,3,4,4,4,3,4,3,3,3,4,2,4,2,2,3,5,4,2,4,3,3,5,4,3,4,4,Preparing for examinations,Cost of resources,Better internet access
+S0053,College of Teacher Education,BTLEd HE,1st Year,4,4,4,4,4,4,5,3,3,3,4,4,3,4,4,4,4,3,4,2,4,5,5,5,4,5,4,3,5,3,4,5,Learning new topics,Limited device availability,More access to library resources
+S0054,College of Engineering and Industrial Technology,BSCE,2nd Year,3,3,4,4,2,3,5,4,3,3,3,4,2,3,5,3,1,1,3,2,2,3,4,3,2,3,4,1,2,3,5,2,Reviewing lessons,Limited internet access,Better internet access
+S0055,College of Engineering and Industrial Technology,BSABE,1st Year,2,3,4,2,3,2,4,3,3,3,4,2,2,3,4,2,1,3,3,2,2,4,5,4,3,5,5,4,5,4,4,2,Research,Limited internet access,Better internet access
+S0056,College of Business Administration,BS Entrep,2nd Year,3,3,4,1,3,2,5,2,2,4,5,4,2,2,5,4,2,3,5,3,2,2,5,2,4,4,5,2,2,2,5,4,Preparing for examinations,No major challenges,More digital resources
+S0057,College of Business Administration,BS Entrep,4th Year,4,3,5,4,3,3,5,4,4,4,3,4,3,5,4,4,3,5,5,3,5,4,4,2,4,5,4,3,4,5,3,5,Research,Limited internet access,More digital resources
+S0058,College of Computing and Information Sciences,BSIS,1st Year,5,4,3,5,4,4,3,4,4,5,3,4,4,4,3,4,5,5,5,5,4,4,4,4,5,4,4,5,3,3,4,4,Research,No major challenges,More study spaces
+S0059,College of Teacher Education,BTLEd HE,5th Year,4,5,5,4,3,3,5,4,4,3,5,4,4,5,5,4,4,4,5,5,4,5,4,3,4,3,5,3,4,4,4,5,Research,No major challenges,More printed materials
+S0060,College of Agriculture,BSA Agron,1st Year,3,4,5,3,3,4,4,4,4,4,4,2,2,2,4,3,3,4,3,3,4,4,4,3,4,3,4,4,3,3,5,4,Completing assignments,Cost of resources,More study spaces
+S0061,College of Engineering and Industrial Technology,BSECE,4th Year,3,3,4,4,2,3,3,2,2,3,3,3,3,4,4,2,1,3,4,2,3,2,4,4,3,4,4,3,3,3,4,3,Completing assignments,Lack of available materials,More study spaces
+S0062,College of Computing and Information Sciences,BSIS,4th Year,3,4,3,4,4,4,5,3,2,3,3,4,2,4,4,4,4,3,4,3,2,3,5,3,4,2,5,3,3,4,4,4,Research,Cost of resources,More access to library resources
+S0063,College of Business Administration,BS Entrep,4th Year,4,3,5,4,4,3,4,3,3,3,3,3,4,3,4,3,3,4,3,2,3,3,5,4,2,3,3,3,3,4,4,3,Preparing for examinations,Limited device availability,Better internet access
+S0064,College of Arts and Sciences,BS Bio,4th Year,4,5,5,4,4,5,4,4,4,4,4,4,5,5,5,5,3,5,4,4,4,4,4,4,4,4,4,5,4,2,5,4,Reviewing lessons,Limited internet access,Better internet access
+S0065,College of Arts and Sciences,BSAM,5th Year,3,3,3,4,4,3,3,5,5,5,3,4,4,5,4,4,4,5,5,3,4,4,5,5,5,3,4,3,4,5,5,4,Learning new topics,No major challenges,More access to library resources
+S0066,College of Teacher Education,BSEd Eng,2nd Year,2,3,4,3,1,4,4,3,3,2,5,3,1,3,4,3,1,3,4,2,3,3,5,3,2,3,4,3,2,3,3,3,Completing assignments,Cost of resources,More digital resources
+S0067,College of Teacher Education,BTLEd HE,4th Year,4,4,5,5,2,3,3,3,3,2,4,4,2,1,3,2,4,3,4,2,2,4,3,4,2,4,4,3,3,2,4,3,Preparing for examinations,No major challenges,More printed materials
+S0068,College of Engineering and Industrial Technology,BSCE,5th Year,5,4,4,3,5,5,3,4,5,4,4,3,5,4,4,5,5,4,3,5,5,5,4,4,4,4,4,4,4,4,4,4,Completing assignments,Cost of resources,More study spaces
+S0069,College of Arts and Sciences,BSAM,2nd Year,4,5,5,5,4,3,3,4,4,4,4,4,4,5,5,4,4,5,4,2,4,4,5,4,4,4,3,3,4,5,3,4,Preparing for examinations,Lack of available materials,More access to library resources
+S0070,College of Agriculture,BSA AnSci,3rd Year,4,3,5,4,4,4,4,4,4,4,3,5,5,5,4,3,5,5,5,5,5,5,5,4,4,4,5,4,5,5,5,4,Completing assignments,Limited device availability,Better internet access
+S0071,College of Computing and Information Sciences,BSIS,1st Year,4,5,5,3,4,5,3,2,5,4,5,5,4,4,3,4,4,3,4,3,4,4,4,5,4,4,5,4,4,4,5,4,Research,Limited device availability,More digital resources
+S0072,College of Engineering and Industrial Technology,BIT-HVRAC,3rd Year,3,4,5,4,4,3,3,3,2,4,5,4,2,2,5,3,4,3,4,3,4,2,5,5,1,3,5,3,4,4,4,3,Reviewing lessons,Lack of available materials,More printed materials
+S0073,College of Teacher Education,BSEd Eng,2nd Year,3,3,4,3,2,3,5,3,2,3,5,4,2,3,4,3,4,3,4,4,5,3,3,3,3,3,4,3,3,4,3,3,Preparing for examinations,Limited device availability,More study spaces
+S0074,College of Teacher Education,BSEd Math,1st Year,4,4,5,4,4,4,5,3,5,4,4,5,5,4,5,5,3,4,4,3,5,3,4,5,4,4,5,4,4,3,4,5,Completing assignments,Limited device availability,More printed materials
+S0075,College of Teacher Education,BEEd,1st Year,4,4,4,4,5,3,4,4,3,4,4,4,4,5,5,4,5,4,4,3,4,4,4,4,4,4,3,4,3,5,5,4,Reviewing lessons,Limited internet access,More access to library resources
+S0076,College of Engineering and Industrial Technology,BIT-HVRAC,3rd Year,3,3,4,2,2,3,3,3,2,3,4,3,2,3,4,4,2,4,3,2,2,3,4,3,3,2,5,2,3,2,4,3,Preparing for examinations,No major challenges,More study spaces
+S0077,College of Computing and Information Sciences,BSIT,4th Year,2,4,4,3,5,3,3,2,4,3,4,4,3,2,4,4,3,3,3,4,4,2,3,5,4,3,4,3,2,4,4,4,Learning new topics,Lack of available materials,No suggestion
+S0078,College of Arts and Sciences,BSES,4th Year,2,3,4,2,2,2,4,2,3,3,5,3,2,3,5,2,2,3,5,3,3,2,4,2,3,4,4,2,3,3,4,2,Completing assignments,Limited device availability,Better internet access
+S0079,College of Computing and Information Sciences,BSIS,2nd Year,4,3,3,3,2,4,4,2,2,1,5,3,1,3,5,2,1,3,3,2,3,3,4,3,2,3,4,3,3,3,4,3,Preparing for examinations,No major challenges,More digital resources
+S0080,College of Arts and Sciences,BS Bio,2nd Year,3,4,4,3,2,4,5,2,3,2,5,3,1,4,4,2,1,3,3,2,2,2,5,3,2,3,5,3,3,4,4,4,Preparing for examinations,No major challenges,More access to library resources
+S0081,College of Engineering and Industrial Technology,BSECE,1st Year,5,4,5,4,3,4,5,4,4,5,4,4,4,3,4,3,3,3,4,5,5,4,4,4,3,3,3,3,4,3,4,4,Preparing for examinations,No major challenges,Better internet access
+S0082,College of Agriculture,BSA Horti,1st Year,4,5,3,5,2,4,5,5,4,3,3,4,5,4,5,4,4,5,4,3,5,2,4,3,4,4,5,5,4,4,5,3,Learning new topics,Limited device availability,Better internet access
+S0083,College of Engineering and Industrial Technology,BSABE,2nd Year,3,4,4,4,2,4,5,4,2,3,4,3,3,4,4,3,3,3,4,4,4,3,4,3,4,3,4,2,4,4,4,2,Completing assignments,Lack of available materials,More digital resources
+S0084,College of Engineering and Industrial Technology,BSABE,2nd Year,2,3,5,2,2,3,4,3,3,3,4,2,1,3,4,2,3,3,3,2,2,3,5,2,2,3,4,2,1,2,4,4,Preparing for examinations,Limited internet access,Better internet access
+S0085,College of Arts and Sciences,BS Bio,4th Year,4,5,4,3,5,4,4,5,4,4,4,3,3,5,5,3,4,5,5,5,5,2,3,4,5,5,5,2,5,5,4,5,Completing assignments,Limited internet access,No suggestion
+S0086,College of Business Administration,BS Entrep,4th Year,3,2,3,2,2,4,4,2,2,2,5,2,3,2,5,3,1,2,5,3,3,3,4,3,3,3,4,2,3,3,4,3,Reviewing lessons,Cost of resources,More printed materials
+S0087,College of Teacher Education,BSEd Sci,2nd Year,5,5,5,4,3,5,4,4,3,4,4,4,4,3,5,4,5,5,5,3,5,3,4,3,5,5,4,5,3,3,5,3,Completing assignments,Limited internet access,Better internet access
+S0088,College of Agriculture,BSA Agron,1st Year,4,4,4,4,3,3,5,4,4,5,4,3,4,4,3,3,3,5,5,4,4,4,4,4,4,4,5,3,5,4,5,5,Preparing for examinations,Cost of resources,Better internet access
+S0089,College of Teacher Education,BSEd Math,4th Year,4,4,5,4,2,3,2,5,3,3,3,3,3,4,3,5,1,4,3,3,3,3,4,4,2,4,4,3,2,4,4,2,Completing assignments,No major challenges,More study spaces
+S0090,College of Engineering and Industrial Technology,BIT-CT,3rd Year,2,3,5,2,2,3,4,2,3,3,5,2,3,4,4,2,3,4,5,2,2,4,4,2,2,2,4,3,2,3,5,2,Preparing for examinations,Limited device availability,Better internet access
+S0091,College of Arts and Sciences,BS Bio,4th Year,4,3,3,3,4,3,5,4,4,3,5,4,3,3,4,5,3,4,5,3,3,3,5,4,5,4,5,4,3,5,5,4,Completing assignments,Limited internet access,More access to library resources
+S0092,College of Agriculture,BSAF,4th Year,3,3,4,3,4,2,4,4,3,3,4,4,3,3,4,5,2,5,4,4,2,3,3,3,4,4,4,3,4,3,4,5,Research,Limited device availability,More access to library resources
+S0093,College of Teacher Education,BTLEd AFA,1st Year,4,4,5,5,4,5,4,4,4,3,4,5,3,5,4,4,3,5,5,4,4,5,3,3,3,4,3,4,4,4,5,3,Research,Limited internet access,More digital resources
+S0094,College of Teacher Education,ABEL,4th Year,2,3,5,4,1,3,4,2,3,2,4,4,1,3,4,1,2,2,4,2,3,2,3,3,1,2,4,2,4,4,5,2,Completing assignments,Limited internet access,Better internet access
+S0095,College of Teacher Education,ABEL,1st Year,5,4,5,4,5,5,5,5,5,4,4,4,4,5,4,2,4,4,2,3,4,3,4,4,5,4,5,4,5,3,4,5,Reviewing lessons,Lack of available materials,More digital resources
+S0096,College of Teacher Education,BSEd Sci,3rd Year,4,2,2,4,4,3,3,3,3,4,4,2,1,2,3,2,2,4,4,3,3,4,3,3,3,3,4,4,3,4,4,4,Reviewing lessons,Limited internet access,More printed materials
+S0097,College of Agriculture,BSAF,3rd Year,2,3,4,4,3,4,3,4,3,4,4,4,3,4,3,3,3,3,4,3,3,3,5,3,2,3,4,2,3,3,5,3,Research,Limited device availability,More digital resources
+S0098,College of Teacher Education,BSEd Math,4th Year,3,3,3,3,2,4,2,3,4,3,5,5,3,4,4,4,3,2,4,4,3,4,5,3,4,2,4,2,2,3,4,4,Reviewing lessons,Lack of available materials,More printed materials
+S0099,College of Teacher Education,BEEd,1st Year,2,2,4,3,2,3,4,3,3,4,3,3,4,3,4,4,3,4,3,5,4,2,4,3,4,2,4,4,2,3,4,3,Completing assignments,Lack of available materials,More access to library resources
+S0100,College of Agriculture,DIFT,1st Year,2,3,5,2,1,3,5,3,3,3,5,2,3,3,4,3,4,4,3,2,2,3,5,1,3,4,4,3,3,3,5,5,Reviewing lessons,Limited internet access,Better internet access
+S0101,College of Computing and Information Sciences,BSIT,1st Year,3,4,4,3,1,3,4,2,2,3,5,4,2,3,4,3,2,4,4,3,3,2,3,1,2,4,4,1,3,3,5,3,Reviewing lessons,No major challenges,More digital resources
+S0102,College of Teacher Education,BSEd Sci,3rd Year,4,4,5,4,4,3,4,4,3,5,3,3,4,4,3,4,3,5,5,3,5,5,5,5,5,4,5,4,5,4,4,4,Reviewing lessons,Lack of available materials,Better internet access
+S0103,College of Agriculture,BS Agrib,3rd Year,3,1,4,4,3,1,2,2,3,3,5,3,3,4,4,3,5,3,4,3,5,3,3,4,4,4,5,2,2,4,4,3,Preparing for examinations,Limited internet access,More access to library resources
+S0104,College of Teacher Education,BEEd,3rd Year,1,4,5,2,3,3,4,1,2,3,5,2,3,3,4,2,2,4,4,2,3,2,3,2,3,4,2,3,2,4,4,2,Completing assignments,Cost of resources,No suggestion
+S0105,College of Teacher Education,BTLEd AFA,1st Year,4,5,4,3,4,2,2,3,4,2,4,4,1,3,3,3,4,4,4,3,4,2,4,2,3,3,4,4,3,3,3,4,Research,Limited device availability,More digital resources
+S0106,College of Computing and Information Sciences,BSIT,2nd Year,3,3,4,3,2,4,4,2,3,3,3,3,1,4,5,3,3,3,4,2,3,3,4,3,3,1,3,3,2,4,3,2,Completing assignments,No major challenges,Better internet access
+S0107,College of Business Administration,BS Entrep,2nd Year,3,3,5,1,1,4,5,3,3,4,5,1,1,2,4,3,3,4,4,2,2,2,5,3,4,4,5,3,4,4,4,2,Preparing for examinations,Limited internet access,Better internet access
+S0108,College of Computing and Information Sciences,BSIS,2nd Year,2,3,4,2,2,4,4,2,2,2,4,3,2,2,3,1,2,3,4,1,3,4,4,2,2,4,5,1,2,4,3,3,Preparing for examinations,Limited device availability,Better internet access
+S0109,College of Business Administration,BS Entrep,3rd Year,4,4,3,5,4,5,4,3,5,3,4,3,3,4,3,4,5,3,4,3,4,5,4,4,3,5,4,4,4,4,5,3,Research,Cost of resources,More access to library resources
+S0110,College of Arts and Sciences,BSAM,2nd Year,3,2,4,1,3,2,3,2,3,2,4,3,1,3,4,3,1,3,3,3,3,3,4,2,2,4,4,3,2,3,3,4,Preparing for examinations,Limited internet access,No suggestion
+S0111,College of Agriculture,BSA AnSci,1st Year,5,5,5,3,4,4,5,4,4,4,4,4,4,5,4,4,5,4,5,4,4,5,4,3,4,4,3,5,5,4,4,4,Completing assignments,Limited internet access,More access to library resources
+S0112,College of Engineering and Industrial Technology,BIT-WAFT,1st Year,2,4,4,3,3,3,4,3,3,3,4,4,3,2,3,3,4,2,4,4,3,3,4,3,4,3,4,3,3,4,4,4,Learning new topics,No major challenges,More printed materials
+S0113,College of Arts and Sciences,BS Bio,3rd Year,2,3,4,4,4,3,4,2,3,3,4,3,3,2,3,4,3,4,2,4,4,4,4,4,3,3,4,3,3,4,4,4,Learning new topics,Limited internet access,More access to library resources
+S0114,College of Agriculture,BSAF,2nd Year,2,4,3,3,3,3,4,4,2,3,3,3,3,4,5,4,4,2,4,3,3,4,4,4,4,4,4,3,3,1,4,4,Preparing for examinations,Limited internet access,More digital resources
+S0115,College of Agriculture,BSA Horti,5th Year,5,5,4,4,4,4,5,5,4,4,5,3,5,5,4,3,4,4,5,5,4,5,5,3,4,5,2,3,4,4,4,4,Preparing for examinations,No major challenges,More study spaces
+S0116,College of Agriculture,BSAF,3rd Year,4,4,5,5,4,2,3,4,4,5,4,5,3,4,5,3,3,5,4,3,4,4,5,3,5,4,5,4,5,4,5,5,Learning new topics,Lack of available materials,More digital resources
+S0117,College of Engineering and Industrial Technology,BSECE,5th Year,3,4,4,4,2,4,4,2,2,4,2,3,2,3,5,5,2,3,4,4,1,3,2,3,5,3,3,2,2,4,3,4,Completing assignments,No major challenges,More digital resources
+S0118,College of Arts and Sciences,BSES,3rd Year,4,4,4,3,3,3,4,1,4,3,5,4,3,3,3,3,3,3,3,2,3,3,5,3,3,3,3,2,3,3,3,3,Completing assignments,Limited internet access,Better internet access
+S0119,College of Agriculture,BSA AnSci,3rd Year,3,3,5,3,2,4,5,4,4,4,4,4,3,4,5,4,3,5,4,4,4,4,5,4,5,5,5,4,3,5,3,5,Research,Lack of available materials,Better internet access
+S0120,College of Arts and Sciences,BS Bio,1st Year,2,2,4,3,3,4,4,3,3,2,3,3,2,4,4,2,3,3,4,2,4,4,5,3,3,3,3,3,3,4,5,3,Learning new topics,Lack of available materials,More digital resources
+S0121,College of Computing and Information Sciences,BSIT,5th Year,3,3,4,3,3,3,4,3,3,4,3,3,1,4,3,2,3,3,4,3,3,2,5,3,3,4,4,2,4,4,3,2,Preparing for examinations,No major challenges,More access to library resources
+S0122,College of Arts and Sciences,BSES,3rd Year,3,3,4,5,4,4,5,3,3,4,4,4,2,4,4,2,3,4,3,3,4,2,5,3,4,3,3,2,3,4,3,3,Completing assignments,Lack of available materials,More printed materials
+S0123,College of Engineering and Industrial Technology,BIT-WAFT,2nd Year,3,2,4,2,4,3,5,3,3,5,4,2,2,2,4,3,4,4,5,3,3,3,3,2,3,3,2,2,3,3,3,3,Reviewing lessons,Limited internet access,No suggestion
+S0124,College of Teacher Education,BSEd Eng,3rd Year,4,5,5,4,5,4,5,5,4,3,3,5,4,3,5,3,4,4,4,4,4,4,5,3,4,4,4,3,4,4,5,5,Reviewing lessons,No major challenges,More printed materials
+S0125,College of Agriculture,DIFT,4th Year,5,5,4,4,3,3,5,5,4,3,5,4,4,5,3,4,4,5,4,4,4,4,4,4,5,5,4,4,4,5,4,3,Preparing for examinations,No major challenges,No suggestion
+S0126,College of Teacher Education,BTLEd HE,3rd Year,1,5,4,2,2,3,4,3,2,4,3,3,3,3,5,1,2,3,5,3,2,4,5,1,2,4,5,2,2,3,4,2,Completing assignments,Lack of available materials,More access to library resources
+S0127,College of Arts and Sciences,BSES,2nd Year,3,3,3,4,3,5,4,4,3,5,4,5,3,4,4,3,5,4,4,4,4,5,4,2,5,4,5,4,5,4,4,3,Completing assignments,No major challenges,More access to library resources
+S0128,College of Business Administration,BS Entrep,3rd Year,5,3,4,4,3,4,4,2,1,2,4,4,2,4,3,3,2,3,3,4,1,4,4,2,3,3,4,3,3,3,3,4,Research,Lack of available materials,More printed materials
+S0129,College of Arts and Sciences,BSES,2nd Year,3,3,5,3,3,3,5,3,2,2,4,3,2,3,2,3,3,3,4,3,4,3,4,3,3,3,4,2,4,2,4,4,Learning new topics,Limited internet access,Better internet access
+S0130,College of Teacher Education,BTLEd HE,1st Year,3,4,4,3,2,4,5,4,2,4,4,2,2,3,4,1,2,2,3,2,4,4,3,2,3,3,4,2,4,2,4,3,Completing assignments,No major challenges,More access to library resources
+S0131,College of Engineering and Industrial Technology,BIT-WAFT,2nd Year,4,3,4,2,4,4,3,4,4,3,3,4,2,4,3,3,2,4,2,3,3,5,4,3,3,3,4,4,4,4,4,3,Preparing for examinations,Lack of available materials,More access to library resources
+S0132,College of Engineering and Industrial Technology,BSECE,1st Year,4,4,4,5,4,4,5,4,4,4,5,4,4,4,5,3,4,5,4,5,5,5,5,4,5,5,4,2,3,4,4,4,Completing assignments,Limited device availability,More access to library resources
+S0133,College of Engineering and Industrial Technology,BIT-CT,1st Year,2,3,5,3,3,5,4,4,2,3,5,3,2,3,3,4,2,4,3,4,3,2,5,3,2,4,4,3,4,4,4,4,Learning new topics,Limited device availability,No suggestion
+S0134,College of Engineering and Industrial Technology,BIT-HVRAC,3rd Year,3,4,4,5,5,3,4,3,3,3,4,4,3,3,4,2,3,3,4,4,3,4,3,4,3,4,5,2,5,3,5,2,Completing assignments,Limited device availability,More printed materials
+S0135,College of Teacher Education,BSEd Math,2nd Year,4,3,4,4,3,4,3,1,4,4,4,3,2,3,5,3,3,5,4,2,4,2,3,3,3,2,5,3,3,2,5,3,Reviewing lessons,No major challenges,Better internet access
+S0136,College of Arts and Sciences,BSAM,3rd Year,5,3,4,2,3,4,3,4,2,4,3,3,3,3,2,3,1,4,3,2,3,3,4,4,2,4,4,4,3,3,5,4,Reviewing lessons,No major challenges,More study spaces
+S0137,College of Agriculture,BSA Agron,1st Year,5,4,3,3,4,4,4,4,3,4,5,5,5,4,5,5,4,3,4,5,4,4,4,4,5,3,5,4,4,5,5,5,Learning new topics,No major challenges,Better internet access
+S0138,College of Agriculture,BSAF,3rd Year,4,4,4,5,4,5,5,4,3,5,3,5,5,5,5,5,5,5,4,2,4,5,4,4,5,2,4,4,3,4,3,4,Learning new topics,Limited device availability,Better internet access
+S0139,College of Agriculture,BSAF,2nd Year,3,3,3,4,5,3,4,4,3,4,5,2,2,3,4,3,2,3,4,3,3,3,3,3,3,2,3,4,3,3,4,4,Reviewing lessons,Limited device availability,More access to library resources
+S0140,College of Business Administration,BS Entrep,4th Year,4,3,5,4,5,5,4,3,5,5,4,5,3,4,5,3,4,5,3,3,5,5,3,4,5,5,3,3,3,4,5,4,Reviewing lessons,Cost of resources,More study spaces
+S0141,College of Teacher Education,BSEd Eng,1st Year,4,4,4,5,4,4,4,5,5,4,4,4,5,3,3,4,3,4,4,3,4,3,4,5,5,5,3,3,5,4,4,4,Research,Limited internet access,More access to library resources
+S0142,College of Arts and Sciences,BS Bio,2nd Year,4,4,3,4,4,4,4,5,3,4,5,5,3,3,3,4,4,4,4,4,5,5,5,4,4,4,4,3,5,3,5,5,Completing assignments,Limited internet access,No suggestion
+S0143,College of Engineering and Industrial Technology,BSECE,1st Year,4,4,4,5,1,3,5,4,1,4,4,4,3,4,3,3,3,2,4,4,3,2,4,2,3,3,5,3,2,4,3,3,Reviewing lessons,Limited device availability,Better internet access
+S0144,College of Arts and Sciences,BSAM,1st Year,3,4,4,5,3,3,4,5,4,5,5,5,4,5,5,4,4,4,4,3,4,5,5,3,5,4,4,5,5,5,4,4,Completing assignments,Cost of resources,No suggestion
+S0145,College of Computing and Information Sciences,BSIT,4th Year,3,4,5,4,4,4,5,3,5,3,5,2,2,2,5,3,3,3,4,2,2,4,4,3,3,2,3,3,4,3,3,4,Completing assignments,Lack of available materials,No suggestion
+S0146,College of Agriculture,BSA Agron,2nd Year,3,3,4,2,2,4,3,3,3,4,2,5,2,3,3,5,3,4,5,4,4,3,4,2,2,3,5,4,3,3,4,3,Research,Limited internet access,More study spaces
+S0147,College of Engineering and Industrial Technology,BSECE,2nd Year,3,3,5,4,4,4,5,3,3,4,5,5,3,4,4,2,4,3,5,4,5,4,5,5,4,4,4,4,3,5,4,4,Research,No major challenges,No suggestion
+S0148,College of Arts and Sciences,BSES,5th Year,3,4,4,3,4,5,3,3,4,3,4,4,4,5,3,5,5,5,4,3,3,5,4,4,4,4,4,4,3,5,5,5,Completing assignments,Lack of available materials,More digital resources
+S0149,College of Engineering and Industrial Technology,BSECE,3rd Year,3,5,5,4,4,4,4,3,5,5,4,4,4,3,5,5,3,5,3,4,5,4,5,2,4,4,4,4,5,2,5,4,Learning new topics,Limited internet access,More digital resources
+S0150,College of Computing and Information Sciences,BSIS,1st Year,3,5,3,2,4,3,4,4,2,4,3,3,2,3,3,4,5,3,3,2,3,3,4,5,3,4,3,3,4,4,4,4,Preparing for examinations,No major challenges,More study spaces
+S0151,College of Agriculture,DIFT,3rd Year,4,4,4,5,4,5,2,5,3,5,5,3,4,4,4,3,3,5,3,3,4,5,4,3,3,4,4,4,4,3,3,4,Reviewing lessons,No major challenges,More access to library resources
+S0152,College of Agriculture,BSAF,4th Year,3,4,4,5,4,3,5,5,4,5,4,4,4,4,5,4,3,5,5,4,5,4,3,5,5,4,3,5,5,4,3,4,Preparing for examinations,Limited internet access,Better internet access
+S0153,College of Engineering and Industrial Technology,BIT-ET,1st Year,4,3,5,4,5,4,5,4,4,5,4,3,4,5,4,4,5,4,4,4,5,4,4,3,4,5,5,5,4,4,5,3,Completing assignments,Limited internet access,Better internet access
+S0154,College of Agriculture,BS Agrib,2nd Year,3,3,5,3,3,4,2,3,3,3,3,3,3,4,3,3,2,3,4,2,3,3,3,3,4,3,4,3,3,4,4,5,Preparing for examinations,No major challenges,More study spaces
+S0155,College of Teacher Education,BSEd Math,1st Year,3,3,5,3,3,4,2,3,4,4,4,4,2,3,5,4,2,3,2,3,3,4,3,3,2,4,5,4,3,2,4,4,Reviewing lessons,No major challenges,More printed materials
+S0156,College of Computing and Information Sciences,BSIT,4th Year,4,3,5,3,2,1,4,2,2,4,4,4,3,3,5,1,2,4,5,3,3,2,4,4,3,3,4,3,3,3,4,2,Reviewing lessons,Limited internet access,Better internet access
+S0157,College of Teacher Education,ABEL,4th Year,5,4,4,5,4,5,3,3,3,5,5,5,3,4,4,3,4,4,4,3,5,5,4,4,4,4,4,3,3,4,4,4,Learning new topics,Limited internet access,Better internet access
+S0158,College of Agriculture,DIFT,3rd Year,5,5,5,5,4,5,4,4,4,4,3,5,3,4,4,2,3,4,5,4,4,5,5,4,5,4,4,3,5,4,4,5,Research,Limited device availability,More digital resources
+S0159,College of Agriculture,BS Agrib,3rd Year,4,4,3,4,3,2,4,3,1,4,5,3,3,3,3,3,4,3,4,3,4,4,5,3,3,3,5,2,3,4,3,3,Reviewing lessons,No major challenges,Better internet access
+S0160,College of Engineering and Industrial Technology,BIT-HVRAC,3rd Year,3,5,3,5,4,3,4,4,5,4,4,5,4,3,5,4,5,5,5,3,4,4,5,3,4,3,5,3,5,5,4,2,Preparing for examinations,Limited internet access,More access to library resources
+S0161,College of Arts and Sciences,BSAM,1st Year,3,4,5,5,3,4,4,5,5,5,5,5,4,3,4,3,2,5,5,2,4,5,4,3,5,3,5,3,5,5,4,4,Completing assignments,Cost of resources,More digital resources
+S0162,College of Teacher Education,BSEd Math,3rd Year,4,3,3,2,2,3,4,2,3,4,4,1,3,2,4,2,3,2,4,3,2,3,5,3,4,3,5,2,4,2,3,2,Reviewing lessons,Lack of available materials,More study spaces
+S0163,College of Agriculture,BSA Agron,1st Year,4,4,4,4,2,3,4,3,3,4,5,2,2,3,3,4,3,3,5,4,2,3,3,2,4,3,4,2,3,4,3,3,Completing assignments,No major challenges,More study spaces
+S0164,College of Computing and Information Sciences,BSIS,2nd Year,3,4,5,4,2,3,4,5,4,4,4,5,5,5,4,5,5,3,3,4,5,4,5,3,4,4,4,4,5,4,3,4,Completing assignments,Lack of available materials,More printed materials
+S0165,College of Teacher Education,BTLEd HE,2nd Year,4,3,4,3,3,4,4,3,3,5,4,4,3,3,3,2,3,3,5,2,2,3,5,4,4,2,3,4,2,4,2,3,Preparing for examinations,Limited device availability,More digital resources
+S0166,College of Computing and Information Sciences,BSIT,1st Year,1,4,5,4,3,3,4,3,4,3,4,3,3,4,5,3,2,3,4,3,4,3,4,2,3,3,5,3,4,5,4,3,Research,No major challenges,More printed materials
+S0167,College of Engineering and Industrial Technology,BIT-ET,4th Year,5,3,4,3,4,5,3,5,4,5,5,4,4,5,3,4,5,4,3,4,3,4,5,5,4,4,4,4,5,4,5,4,Reviewing lessons,Limited internet access,Better internet access
+S0168,College of Teacher Education,BTLEd IA,2nd Year,3,3,4,3,2,2,5,1,1,3,3,2,1,3,5,2,3,4,5,3,3,4,3,2,2,4,5,2,2,2,4,2,Completing assignments,No major challenges,More digital resources
+S0169,College of Agriculture,BSAF,2nd Year,5,5,3,3,3,4,5,4,4,3,4,5,3,4,3,3,4,4,3,5,4,3,4,4,4,5,5,3,5,4,5,5,Learning new topics,Limited internet access,More printed materials
+S0170,College of Agriculture,BSA AnSci,3rd Year,2,3,4,3,2,3,4,2,2,3,4,2,2,2,3,3,2,2,4,3,2,3,5,4,2,2,3,4,3,2,4,3,Learning new topics,No major challenges,More access to library resources
+S0171,College of Agriculture,BSAF,4th Year,4,4,3,4,5,4,4,5,3,4,4,5,4,5,4,5,4,5,2,3,5,4,4,3,5,4,4,3,4,3,5,5,Reviewing lessons,Cost of resources,Better internet access
+S0172,College of Arts and Sciences,BS Bio,3rd Year,3,3,5,2,3,3,3,2,4,4,4,3,1,4,3,4,3,3,3,4,2,4,4,2,4,3,4,2,4,2,4,3,Completing assignments,Limited internet access,More digital resources
+S0173,College of Agriculture,BSA AnSci,4th Year,3,3,3,3,3,3,5,3,4,3,4,4,3,3,4,3,3,3,3,2,3,3,4,3,3,3,4,2,4,4,4,4,Preparing for examinations,Limited device availability,More digital resources
+S0174,College of Computing and Information Sciences,BSIT,3rd Year,3,3,4,3,2,4,4,4,5,3,5,3,2,3,5,3,2,3,4,2,2,3,4,2,2,3,4,3,3,3,5,3,Completing assignments,Lack of available materials,More access to library resources
+S0175,College of Business Administration,BS Entrep,1st Year,4,2,4,3,5,5,5,4,3,4,4,5,5,5,4,4,4,3,5,4,4,5,5,5,5,4,5,3,4,4,5,5,Research,Lack of available materials,More study spaces
+S0176,College of Agriculture,DIFT,3rd Year,3,4,3,3,3,3,3,4,3,4,4,3,3,2,2,3,3,3,3,2,3,4,3,4,4,3,3,3,3,4,5,3,Research,Cost of resources,More access to library resources
+S0177,College of Engineering and Industrial Technology,BIT-HVRAC,1st Year,5,4,5,5,5,5,5,2,3,5,5,4,4,4,5,4,4,5,4,5,4,4,5,3,3,4,4,5,5,4,4,3,Research,Limited device availability,Better internet access
+S0178,College of Engineering and Industrial Technology,BSCE,3rd Year,3,4,3,5,4,4,4,2,2,4,2,3,2,3,4,2,2,4,3,5,3,2,4,2,3,2,3,3,3,4,5,2,Completing assignments,Limited internet access,No suggestion
+S0179,College of Engineering and Industrial Technology,BIT-CT,3rd Year,3,3,5,5,3,5,3,4,5,3,5,5,5,5,5,4,4,4,5,4,5,5,4,3,5,4,4,5,4,3,5,4,Preparing for examinations,Limited internet access,Better internet access
+S0180,College of Computing and Information Sciences,BSIS,1st Year,3,4,5,5,4,3,5,4,5,4,4,3,4,4,3,3,4,4,5,3,5,5,3,3,4,2,4,3,4,4,4,4,Completing assignments,Cost of resources,More printed materials
+S0181,College of Teacher Education,BSEd Math,2nd Year,4,3,3,4,2,4,4,3,2,5,3,4,1,4,4,2,2,4,5,3,2,3,5,4,3,4,4,3,5,3,4,3,Research,No major challenges,No suggestion
+S0182,College of Engineering and Industrial Technology,BIT-WAFT,3rd Year,2,3,3,3,3,3,3,3,4,4,5,3,2,2,4,3,2,2,3,3,3,2,5,1,2,2,4,3,2,3,4,2,Learning new topics,Limited internet access,More access to library resources
+S0183,College of Arts and Sciences,BSES,1st Year,5,4,4,3,4,3,4,3,4,2,4,3,2,2,3,3,3,2,3,3,3,3,2,5,3,3,4,2,2,5,3,4,Completing assignments,Limited internet access,More digital resources
+S0184,College of Engineering and Industrial Technology,BIT-HVRAC,3rd Year,2,4,4,4,5,3,5,4,5,4,4,4,4,5,5,3,4,3,3,4,3,5,4,3,3,4,5,3,5,5,5,4,Research,Cost of resources,More access to library resources
+S0185,College of Computing and Information Sciences,BSIS,2nd Year,3,3,4,4,4,3,4,4,3,2,5,2,3,5,4,2,1,4,4,3,4,4,5,4,1,3,3,4,5,3,2,3,Research,Lack of available materials,Better internet access
+S0186,College of Teacher Education,BEEd,4th Year,4,4,5,3,4,5,3,5,5,5,5,4,4,4,4,4,4,4,5,4,3,5,5,4,4,5,4,4,4,4,5,4,Preparing for examinations,No major challenges,More printed materials
+S0187,College of Agriculture,BSA Horti,1st Year,4,5,5,4,4,5,4,4,4,4,4,5,4,5,4,3,5,5,4,4,5,5,5,4,5,4,4,5,5,5,5,3,Preparing for examinations,Limited internet access,More access to library resources
+S0188,College of Arts and Sciences,BSES,4th Year,3,3,3,4,3,3,4,2,2,5,3,2,1,2,4,3,1,4,4,1,2,4,4,4,2,3,4,2,3,1,3,1,Reviewing lessons,Limited internet access,More digital resources
+S0189,College of Engineering and Industrial Technology,BIT-CT,1st Year,4,2,3,3,1,3,5,4,4,2,4,4,4,3,4,2,3,3,3,3,2,4,4,3,4,4,3,3,3,4,3,3,Completing assignments,Limited device availability,More printed materials
+S0190,College of Engineering and Industrial Technology,BIT-CT,1st Year,4,4,4,3,3,2,3,3,1,3,4,4,4,3,3,3,3,3,4,3,3,3,3,4,3,3,4,3,2,3,4,3,Research,Limited internet access,More access to library resources
+S0191,College of Agriculture,BSA AnSci,4th Year,3,3,4,2,3,3,3,2,3,4,5,4,3,3,4,2,2,4,4,3,3,2,5,2,3,3,5,3,2,2,5,4,Completing assignments,No major challenges,More printed materials
+S0192,College of Arts and Sciences,BSAM,3rd Year,3,3,4,4,4,4,4,5,4,4,5,4,4,4,5,5,4,5,5,4,4,4,4,4,2,4,4,5,4,4,4,4,Completing assignments,No major challenges,Better internet access
+S0193,College of Business Administration,BS Entrep,3rd Year,3,2,3,4,2,3,4,3,3,2,3,2,1,3,4,2,3,3,3,2,2,3,3,1,3,2,5,3,4,2,4,3,Preparing for examinations,Limited internet access,No suggestion
+S0194,College of Agriculture,DIFT,3rd Year,3,3,4,1,1,1,4,3,2,2,5,3,2,3,5,2,3,2,4,3,3,4,4,2,2,3,4,1,3,3,3,3,Completing assignments,Lack of available materials,More printed materials
+S0195,College of Agriculture,BS Agrib,3rd Year,2,3,5,3,4,2,5,2,3,3,4,2,1,3,3,2,1,4,3,3,2,3,4,2,3,2,2,3,3,3,5,2,Completing assignments,Limited device availability,No suggestion
+S0196,College of Business Administration,BS Entrep,2nd Year,4,2,3,3,4,3,3,4,5,3,4,3,3,2,3,3,3,4,5,3,2,3,4,3,3,3,5,2,4,3,4,4,Reviewing lessons,Lack of available materials,Better internet access
+S0197,College of Arts and Sciences,BSES,4th Year,5,5,4,4,4,5,5,4,3,3,4,5,4,5,4,4,3,4,5,4,5,3,5,4,3,5,3,4,4,4,3,4,Completing assignments,Limited internet access,More printed materials
+S0198,College of Agriculture,BSAF,1st Year,4,3,3,5,3,3,3,1,3,3,3,4,4,2,3,4,3,2,4,3,2,3,2,4,4,4,4,4,2,3,4,5,Research,Lack of available materials,Better internet access
+S0199,College of Business Administration,BS Entrep,2nd Year,2,1,3,3,2,2,4,3,4,4,4,3,3,3,4,3,3,3,3,2,2,3,4,2,2,4,4,2,2,3,3,2,Completing assignments,Limited internet access,More study spaces
+S0200,College of Agriculture,BSA Horti,1st Year,3,3,5,2,3,2,4,2,2,5,4,3,3,4,5,2,2,2,4,2,3,2,5,2,1,3,3,2,2,3,4,2,Reviewing lessons,Cost of resources,No suggestion
+S0201,College of Agriculture,DIFT,4th Year,4,4,5,5,4,5,5,5,5,5,4,4,5,4,5,4,5,4,5,4,5,5,4,4,4,4,4,4,5,5,4,4,Research,Limited internet access,Better internet access
+S0202,College of Agriculture,BSA Agron,1st Year,2,2,3,4,4,3,4,4,2,3,4,3,4,4,4,3,3,2,3,3,3,3,3,3,3,4,4,4,2,5,4,3,Learning new topics,Cost of resources,More printed materials
+S0203,College of Agriculture,DIFT,4th Year,3,3,4,4,3,3,2,4,3,2,5,4,3,3,4,3,4,1,3,4,2,4,4,4,2,3,5,3,4,3,3,4,Research,Limited device availability,More access to library resources
+S0204,College of Business Administration,BS Entrep,4th Year,5,5,4,3,3,4,4,2,3,5,3,3,3,4,5,4,4,4,4,4,5,5,5,3,3,5,4,3,2,5,4,5,Learning new topics,Limited device availability,No suggestion
+S0205,College of Agriculture,BSAF,3rd Year,5,4,3,4,4,5,3,3,4,3,5,4,4,3,3,4,5,4,4,4,4,4,5,5,5,4,4,4,3,4,4,5,Reviewing lessons,Limited internet access,More digital resources
+S0206,College of Agriculture,BSA Agron,2nd Year,4,4,3,5,4,4,4,3,3,3,5,4,4,4,4,4,4,5,4,4,5,3,3,4,4,4,5,4,5,5,5,4,Research,Limited device availability,More digital resources
+S0207,College of Arts and Sciences,BS Bio,4th Year,4,4,4,3,3,4,4,4,3,3,3,4,3,4,4,4,2,4,5,3,3,2,5,4,4,4,3,4,3,3,4,3,Reviewing lessons,Limited device availability,Better internet access
+S0208,College of Engineering and Industrial Technology,BIT-ET,2nd Year,3,4,3,4,5,4,5,4,4,4,4,5,5,5,4,4,4,4,4,3,3,3,5,4,5,4,5,3,5,5,3,5,Completing assignments,Limited device availability,Better internet access
+S0209,College of Agriculture,BSA AnSci,5th Year,4,3,4,4,4,5,4,4,5,4,4,4,3,5,4,5,4,4,4,3,3,4,4,4,4,5,4,5,4,5,5,2,Preparing for examinations,Limited internet access,More printed materials
+S0210,College of Agriculture,BS Agrib,5th Year,3,2,5,3,3,4,4,3,3,3,3,3,3,3,5,2,4,3,5,3,3,4,3,3,4,3,3,2,3,3,4,4,Reviewing lessons,Lack of available materials,More access to library resources
+S0211,College of Agriculture,BSA Agron,4th Year,3,3,5,4,4,3,5,3,4,5,3,5,3,5,4,4,4,5,3,4,5,3,3,4,4,4,4,2,4,4,4,4,Preparing for examinations,Limited internet access,More access to library resources
+S0212,College of Teacher Education,BTLEd AFA,2nd Year,3,3,5,2,2,4,4,3,2,4,3,4,2,2,4,3,2,3,3,2,2,3,5,2,1,3,4,2,2,4,5,2,Reviewing lessons,Limited internet access,Better internet access
+S0213,College of Business Administration,BS Entrep,1st Year,4,4,4,3,2,3,4,4,4,5,4,4,4,4,5,3,3,3,3,4,3,4,4,4,3,3,5,4,3,4,3,3,Preparing for examinations,Limited device availability,Better internet access
+S0214,College of Engineering and Industrial Technology,BIT-ET,2nd Year,2,5,5,4,5,4,4,4,4,5,3,5,5,4,3,4,4,3,4,5,4,5,4,3,4,4,4,4,4,3,4,4,Completing assignments,Limited device availability,More printed materials
+S0215,College of Teacher Education,BEEd,5th Year,2,3,4,3,3,2,3,2,3,3,3,3,2,3,4,2,3,3,4,2,4,2,4,3,2,5,4,2,4,3,3,3,Research,No major challenges,Better internet access
+S0216,College of Computing and Information Sciences,BSIT,4th Year,2,4,3,3,5,4,4,4,3,3,3,3,3,3,3,3,2,2,3,2,3,3,3,4,3,5,4,4,3,3,4,4,Reviewing lessons,No major challenges,Better internet access
+S0217,College of Engineering and Industrial Technology,BIT-HVRAC,4th Year,3,2,5,4,3,2,3,3,4,3,4,4,4,2,4,2,1,3,4,4,2,2,5,2,3,4,4,4,2,2,2,2,Research,Cost of resources,Better internet access
+S0218,College of Teacher Education,BSEd Sci,4th Year,3,3,3,3,3,4,4,3,3,3,3,3,1,4,5,4,4,3,3,4,4,4,5,3,4,3,5,2,5,3,5,3,Completing assignments,Limited internet access,More printed materials
+S0219,College of Business Administration,BS Entrep,2nd Year,3,4,4,4,3,2,3,3,3,5,3,2,2,2,3,2,3,3,3,2,3,3,5,4,4,2,4,2,3,3,2,4,Completing assignments,Cost of resources,More access to library resources
+S0220,College of Engineering and Industrial Technology,BIT-WAFT,2nd Year,5,4,4,5,4,5,5,2,4,4,5,4,4,4,5,4,4,4,4,3,3,5,5,3,4,5,5,5,5,5,5,3,Research,Lack of available materials,Better internet access
+S0221,College of Business Administration,BS Entrep,1st Year,4,5,5,4,4,4,4,3,5,5,5,4,3,5,2,4,5,4,4,4,4,5,5,4,5,4,3,4,4,4,5,4,Preparing for examinations,Cost of resources,More printed materials
+S0222,College of Agriculture,BSA Agron,4th Year,3,4,4,4,2,2,3,3,5,2,3,4,2,2,4,3,2,4,4,3,3,4,4,5,4,2,4,3,3,3,3,3,Completing assignments,Lack of available materials,More access to library resources
+S0223,College of Agriculture,BS Agrib,1st Year,3,4,3,2,4,3,5,2,3,4,3,3,2,5,3,2,2,3,5,3,3,4,4,2,1,4,5,2,2,1,4,2,Completing assignments,Limited device availability,Better internet access
+S0224,College of Engineering and Industrial Technology,BIT-WAFT,1st Year,4,5,4,5,4,4,5,4,5,4,5,4,5,4,5,5,4,5,3,4,5,4,4,5,4,5,3,4,5,4,4,3,Preparing for examinations,No major challenges,More digital resources
+S0225,College of Arts and Sciences,BSAM,3rd Year,3,1,4,3,2,3,3,4,3,4,2,3,3,3,3,2,3,5,3,4,2,4,3,3,2,2,3,3,3,2,5,3,Reviewing lessons,Cost of resources,More digital resources
+S0226,College of Teacher Education,BEEd,1st Year,4,4,5,2,5,4,4,4,4,4,4,3,3,3,3,3,3,3,4,3,3,4,4,3,4,4,3,4,2,2,4,4,Reviewing lessons,Limited internet access,More printed materials
+S0227,College of Agriculture,BSAF,1st Year,2,4,3,4,4,4,4,3,3,3,3,4,2,3,4,3,4,4,5,3,3,3,4,4,4,4,3,2,3,4,5,4,Completing assignments,Limited internet access,More study spaces
+S0228,College of Agriculture,BSA Horti,1st Year,4,5,4,3,5,4,3,4,4,5,4,2,4,3,5,5,5,5,4,3,4,5,4,4,4,4,3,3,3,3,5,2,Research,No major challenges,More study spaces
+S0229,College of Arts and Sciences,BSES,3rd Year,3,2,4,3,3,3,4,3,2,4,4,3,3,4,5,3,2,2,5,2,2,4,4,1,4,4,4,3,4,3,4,2,Reviewing lessons,Limited internet access,Better internet access
+S0230,College of Teacher Education,BTLEd AFA,4th Year,3,4,5,4,4,4,4,4,4,4,5,4,5,5,4,4,5,5,5,4,4,4,4,3,3,4,5,4,5,4,4,4,Preparing for examinations,Lack of available materials,More printed materials
+S0231,College of Teacher Education,BSEd Eng,4th Year,5,4,3,3,4,4,5,2,5,5,4,3,4,4,3,3,3,4,4,3,3,5,4,4,4,4,5,5,5,4,5,4,Completing assignments,Limited internet access,Better internet access
+S0232,College of Agriculture,BSA Agron,3rd Year,3,3,5,3,1,3,4,2,2,3,5,2,2,2,5,2,2,4,4,3,2,3,4,1,2,3,5,3,2,3,5,2,Completing assignments,Lack of available materials,More printed materials
+S0233,College of Agriculture,BSAF,4th Year,2,3,4,4,4,3,3,5,4,3,4,4,4,3,5,4,3,4,3,3,3,2,5,4,3,3,4,4,4,2,4,4,Learning new topics,Limited device availability,More access to library resources
+S0234,College of Arts and Sciences,BSES,4th Year,4,3,3,3,3,3,4,2,3,4,4,3,3,5,5,2,3,4,4,2,1,4,4,3,3,4,3,3,3,3,4,4,Reviewing lessons,No major challenges,More access to library resources
+S0235,College of Engineering and Industrial Technology,BIT-ET,3rd Year,4,4,4,2,5,5,5,4,4,4,4,5,4,5,4,4,3,5,5,4,4,4,4,4,5,5,4,4,5,3,4,4,Completing assignments,Lack of available materials,More digital resources
+S0236,College of Agriculture,BS Agrib,3rd Year,3,1,5,2,2,3,4,4,3,4,3,3,2,3,4,4,2,3,4,3,4,3,4,3,3,2,3,3,5,3,3,4,Completing assignments,Limited internet access,More printed materials
+S0237,College of Teacher Education,BTLEd HE,1st Year,2,2,4,3,3,3,5,2,3,3,4,2,1,2,4,1,3,3,4,4,3,3,4,2,3,3,4,3,3,2,4,2,Completing assignments,Cost of resources,Better internet access
+S0238,College of Business Administration,BS Entrep,4th Year,4,3,2,3,3,4,5,3,3,2,4,4,3,3,3,3,2,3,4,4,4,4,4,4,3,3,3,3,3,4,5,3,Completing assignments,No major challenges,More digital resources
+S0239,College of Engineering and Industrial Technology,BSECE,4th Year,4,3,3,5,1,3,5,4,4,3,5,3,3,5,3,2,4,3,3,3,2,3,2,2,3,3,3,2,3,3,5,4,Preparing for examinations,Limited device availability,Better internet access
+S0240,College of Arts and Sciences,BS Bio,5th Year,2,2,5,3,3,2,4,3,2,1,4,3,1,3,5,3,2,4,5,2,3,2,4,3,3,3,3,3,3,3,3,2,Completing assignments,Limited internet access,Better internet access
+S0241,College of Teacher Education,BTLEd IA,2nd Year,4,4,3,4,4,4,5,4,4,4,4,4,4,4,4,5,4,4,5,4,5,3,4,3,4,4,4,3,5,5,4,4,Completing assignments,No major challenges,More access to library resources
+S0242,College of Engineering and Industrial Technology,BSABE,1st Year,2,2,4,2,2,2,3,1,1,3,4,3,3,3,3,3,2,3,5,3,2,3,4,3,2,2,4,3,4,3,5,3,Reviewing lessons,No major challenges,More digital resources
+S0243,College of Arts and Sciences,BSAM,2nd Year,5,4,5,4,3,4,4,4,4,5,5,4,5,4,5,3,4,4,5,4,5,5,4,4,4,4,4,4,5,4,4,5,Reviewing lessons,Limited internet access,More printed materials
+S0244,College of Agriculture,BSAF,4th Year,3,5,5,4,5,5,5,3,4,5,5,4,3,4,4,3,3,5,4,3,4,4,5,4,5,5,4,3,5,5,4,4,Reviewing lessons,Limited internet access,More digital resources
+S0245,College of Teacher Education,BEEd,1st Year,1,3,4,3,3,3,3,2,5,4,5,3,1,3,5,2,1,4,4,3,2,2,3,2,3,3,5,3,2,3,5,3,Research,Lack of available materials,More digital resources
+S0246,College of Agriculture,BSA Horti,2nd Year,3,4,3,3,3,4,4,2,3,3,4,3,4,4,5,2,1,4,4,3,3,3,5,2,2,4,4,3,2,4,4,2,Reviewing lessons,No major challenges,More study spaces
+S0247,College of Teacher Education,ABEL,4th Year,3,1,4,2,3,2,4,3,4,3,5,3,3,2,4,3,4,3,4,4,2,4,3,3,3,4,5,4,3,4,5,3,Learning new topics,Limited internet access,More digital resources
+S0248,College of Arts and Sciences,BSAM,4th Year,4,2,4,4,2,4,2,3,4,3,5,5,1,2,4,2,3,4,4,3,4,2,3,5,2,4,3,2,3,3,3,3,Research,Limited device availability,More printed materials
+S0249,College of Arts and Sciences,BSAM,3rd Year,4,5,4,4,5,4,3,5,4,5,3,5,3,4,4,4,2,5,4,2,5,4,5,4,4,3,4,4,5,4,5,4,Completing assignments,No major challenges,More access to library resources
+S0250,College of Computing and Information Sciences,BSIS,4th Year,4,5,5,4,4,4,4,4,5,4,5,4,4,5,5,4,5,4,4,4,5,3,5,4,5,4,5,4,5,3,4,4,Preparing for examinations,No major challenges,More printed materials
+S0251,College of Agriculture,BSAF,3rd Year,2,3,4,2,3,3,4,5,4,4,4,3,4,4,4,4,2,3,4,3,1,3,5,4,3,2,4,4,2,4,5,3,Research,Limited internet access,Better internet access
+S0252,College of Teacher Education,BTLEd HE,4th Year,3,3,4,2,3,3,4,2,3,3,4,3,1,3,4,2,1,2,4,2,1,4,4,3,2,3,4,4,2,3,4,2,Learning new topics,Lack of available materials,More printed materials
+S0253,College of Agriculture,BS Agrib,4th Year,3,5,4,3,3,4,3,2,4,3,4,4,1,4,3,3,2,2,5,2,2,3,3,3,4,4,2,2,3,4,3,2,Reviewing lessons,No major challenges,More digital resources
+S0254,College of Business Administration,BS Entrep,5th Year,4,4,4,5,3,3,4,4,4,5,3,4,3,4,5,4,5,3,5,3,5,3,4,3,5,3,5,3,4,4,5,3,Completing assignments,Cost of resources,More digital resources
+S0255,College of Teacher Education,BTLEd AFA,4th Year,2,4,3,2,3,2,5,3,2,3,4,1,2,3,4,1,3,1,4,1,3,3,5,3,3,2,5,2,2,3,5,3,Learning new topics,No major challenges,More access to library resources
+S0256,College of Agriculture,BS Agrib,1st Year,2,4,3,3,2,2,3,3,2,4,4,4,3,4,4,2,3,3,4,2,3,4,3,5,4,3,4,2,3,2,4,3,Preparing for examinations,No major challenges,More access to library resources
+S0257,College of Engineering and Industrial Technology,BIT-HVRAC,2nd Year,4,4,5,3,3,4,5,3,4,4,4,5,3,5,5,4,4,5,5,4,5,5,5,4,4,5,5,3,5,5,3,4,Research,Limited internet access,More study spaces
+S0258,College of Teacher Education,BTLEd HE,1st Year,2,2,3,3,3,2,4,3,4,3,5,3,3,4,4,2,1,3,5,3,4,2,4,3,3,2,3,3,2,2,4,2,Preparing for examinations,Limited device availability,Better internet access
+S0259,College of Engineering and Industrial Technology,BIT-HVRAC,1st Year,2,3,4,2,3,5,4,2,3,3,5,3,3,3,2,2,3,4,4,3,3,4,4,2,2,3,5,2,2,2,5,2,Reviewing lessons,Cost of resources,More access to library resources
+S0260,College of Business Administration,BS Entrep,4th Year,3,2,4,4,2,2,4,3,3,2,4,2,2,3,4,2,2,3,4,2,3,2,4,3,2,3,3,4,2,3,5,3,Preparing for examinations,Lack of available materials,More access to library resources
+S0261,College of Teacher Education,BEEd,3rd Year,4,3,3,4,4,3,4,4,3,3,4,3,3,3,3,3,3,3,3,2,3,4,4,3,3,3,4,3,3,3,5,2,Research,Limited device availability,More digital resources
+S0262,College of Teacher Education,BEEd,3rd Year,3,3,4,2,1,3,5,2,3,4,4,3,2,3,5,2,3,3,4,1,2,3,3,4,4,4,5,3,3,3,3,4,Research,Lack of available materials,Better internet access
+S0263,College of Teacher Education,BEEd,5th Year,4,4,3,2,3,4,5,3,5,4,5,4,1,4,3,2,3,2,4,3,3,2,3,5,3,3,4,5,4,4,4,4,Preparing for examinations,No major challenges,More digital resources
+S0264,College of Computing and Information Sciences,BSIS,3rd Year,2,4,4,3,2,2,5,4,3,3,5,4,2,3,4,3,3,3,4,3,4,2,4,3,3,3,4,2,4,2,3,3,Learning new topics,Lack of available materials,More access to library resources
+S0265,College of Engineering and Industrial Technology,BSECE,1st Year,4,5,4,4,5,3,5,4,5,4,4,4,4,5,5,3,3,5,3,4,4,3,4,5,5,3,4,4,5,5,4,3,Reviewing lessons,Limited device availability,More access to library resources
+S0266,College of Business Administration,BS Entrep,3rd Year,5,3,5,4,5,5,3,4,4,4,4,4,3,4,4,4,3,5,4,5,4,3,5,4,3,5,4,2,4,3,4,3,Learning new topics,Limited internet access,Better internet access
+S0267,College of Computing and Information Sciences,BSIT,1st Year,4,5,5,4,2,5,4,5,5,5,4,3,4,4,5,4,5,5,4,3,4,4,3,3,3,4,4,4,5,5,5,4,Learning new topics,Limited internet access,Better internet access
+S0268,College of Engineering and Industrial Technology,BIT-ET,1st Year,4,3,5,5,4,4,4,4,4,5,5,5,4,4,3,4,3,4,4,5,4,3,3,3,5,5,5,3,4,4,4,4,Completing assignments,Limited device availability,More digital resources
+S0269,College of Teacher Education,BSEd Math,3rd Year,3,3,4,4,3,2,3,1,3,2,4,3,1,2,4,3,2,4,5,2,3,2,3,2,3,2,5,2,2,5,4,2,Research,Limited internet access,More printed materials
+S0270,College of Computing and Information Sciences,BSIS,4th Year,5,4,3,5,5,5,4,3,3,5,5,4,4,4,4,4,5,4,4,3,4,4,5,5,4,3,4,5,4,3,3,4,Preparing for examinations,No major challenges,Better internet access
+S0271,College of Computing and Information Sciences,BSIS,2nd Year,4,5,4,4,5,4,3,3,4,5,3,5,5,5,4,3,4,3,4,3,4,4,3,3,5,4,4,3,4,5,5,4,Reviewing lessons,Limited device availability,Better internet access
+S0272,College of Computing and Information Sciences,BSIS,4th Year,2,4,4,2,1,3,4,2,2,2,5,2,3,2,4,2,2,4,4,2,2,3,4,1,4,3,4,2,3,3,5,2,Research,Limited internet access,Better internet access
+S0273,College of Agriculture,BSAF,4th Year,4,2,3,2,3,3,4,4,2,2,3,3,2,3,5,3,4,4,4,3,2,3,5,3,3,4,3,3,5,3,2,4,Preparing for examinations,Limited internet access,More digital resources
+S0274,College of Engineering and Industrial Technology,BSABE,1st Year,5,3,3,2,1,2,3,2,2,2,4,4,2,3,4,3,2,1,3,1,4,5,3,3,2,3,5,3,3,2,4,3,Completing assignments,Limited device availability,More access to library resources
+S0275,College of Arts and Sciences,BS Bio,3rd Year,4,5,4,2,3,3,3,4,3,4,4,5,3,4,4,3,3,4,3,3,3,3,4,4,2,4,4,3,3,3,4,4,Reviewing lessons,Lack of available materials,More digital resources
+S0276,College of Teacher Education,BTLEd HE,1st Year,4,4,3,3,2,4,3,2,5,2,4,3,3,3,3,2,2,3,3,3,5,4,4,3,2,4,5,3,3,5,4,3,Learning new topics,No major challenges,More digital resources
+S0277,College of Business Administration,BS Entrep,4th Year,5,5,5,4,3,5,5,4,5,4,3,4,4,5,3,5,4,5,4,3,4,5,4,3,5,5,4,4,4,3,5,3,Preparing for examinations,Limited internet access,More access to library resources
+S0278,College of Engineering and Industrial Technology,BIT-HVRAC,3rd Year,3,2,4,4,4,3,4,4,4,3,4,4,3,3,4,4,4,3,3,2,3,4,5,3,4,3,4,2,5,3,4,4,Learning new topics,Lack of available materials,Better internet access
+S0279,College of Teacher Education,BSEd Math,1st Year,5,4,4,5,5,4,5,5,4,5,5,4,3,3,3,4,4,5,5,4,4,5,3,3,4,4,3,3,5,3,5,4,Completing assignments,Limited device availability,More access to library resources
+S0280,College of Arts and Sciences,BSES,3rd Year,4,4,5,3,4,4,3,4,3,4,5,5,4,4,5,4,4,5,5,5,4,4,3,4,4,4,4,5,3,4,4,4,Learning new topics,Lack of available materials,More access to library resources
+S0281,College of Agriculture,BSA Horti,5th Year,4,5,5,4,3,4,5,5,5,3,4,5,3,5,4,3,4,3,4,4,4,4,4,4,3,4,4,5,5,5,4,5,Learning new topics,No major challenges,More printed materials
+S0282,College of Engineering and Industrial Technology,BIT-ET,1st Year,3,5,3,3,2,4,4,5,2,3,3,4,3,3,4,2,3,4,4,4,3,3,3,3,3,3,4,4,3,3,4,3,Completing assignments,No major challenges,More study spaces
+S0283,College of Agriculture,BS Agrib,1st Year,4,3,4,4,2,3,5,3,5,3,4,5,3,4,4,4,3,4,4,5,5,4,4,4,3,4,4,4,3,4,4,4,Learning new topics,Limited internet access,Better internet access
+S0284,College of Agriculture,BSAF,1st Year,3,3,4,4,3,4,4,3,3,2,5,4,3,2,3,2,3,2,5,3,3,3,4,3,4,3,4,4,3,4,3,5,Research,No major challenges,More access to library resources
+S0285,College of Engineering and Industrial Technology,BSCE,2nd Year,3,3,3,4,3,3,3,3,3,3,4,2,2,3,4,4,2,3,4,3,3,3,4,4,3,5,4,4,3,4,4,3,Completing assignments,Lack of available materials,Better internet access
+S0286,College of Agriculture,BSA AnSci,2nd Year,3,3,4,5,1,2,4,3,3,2,3,4,3,5,5,3,4,3,3,2,5,3,5,4,3,4,4,3,2,4,5,5,Reviewing lessons,Limited internet access,More study spaces
+S0287,College of Arts and Sciences,BSES,3rd Year,3,2,5,3,2,3,4,1,3,3,4,2,1,3,3,3,3,3,4,3,3,3,4,1,1,3,4,1,4,3,2,2,Completing assignments,Limited internet access,More study spaces
+S0288,College of Engineering and Industrial Technology,BSABE,4th Year,3,3,4,5,3,3,4,4,3,3,5,3,4,3,5,3,4,3,4,3,3,3,3,3,2,4,5,3,4,3,3,4,Reviewing lessons,Limited device availability,No suggestion
+S0289,College of Teacher Education,BSEd Sci,3rd Year,5,5,5,4,4,3,5,4,4,5,4,4,4,4,4,4,5,4,2,5,4,4,5,4,4,4,4,4,3,3,4,5,Preparing for examinations,Limited internet access,More access to library resources
+S0290,College of Arts and Sciences,BS Bio,3rd Year,5,4,3,3,5,5,4,4,4,3,5,3,4,4,4,2,4,5,5,4,4,4,5,4,5,5,5,5,4,5,5,5,Preparing for examinations,Lack of available materials,Better internet access
+S0291,College of Engineering and Industrial Technology,BSECE,4th Year,3,3,5,3,2,4,4,3,1,3,5,2,1,3,3,3,2,3,4,3,4,3,4,1,2,2,5,2,3,4,5,3,Research,Cost of resources,No suggestion
+S0292,College of Teacher Education,BTLEd AFA,2nd Year,2,3,4,1,4,2,5,3,2,2,4,4,2,3,4,1,2,3,4,2,2,3,3,2,2,2,4,2,4,2,4,2,Completing assignments,Lack of available materials,More access to library resources
+S0293,College of Agriculture,BSAF,2nd Year,3,3,4,3,2,3,5,3,2,3,4,3,2,3,4,2,1,3,5,2,3,3,4,3,2,2,4,5,3,2,5,2,Preparing for examinations,Cost of resources,Better internet access
+S0294,College of Teacher Education,BSEd Sci,4th Year,3,2,4,3,4,5,4,3,3,3,5,2,3,5,5,3,4,3,4,3,2,3,4,3,2,3,4,2,2,3,3,3,Research,Cost of resources,No suggestion
+S0295,College of Teacher Education,BSEd Eng,1st Year,4,5,4,3,5,5,5,4,4,4,4,3,4,5,4,5,4,5,4,5,4,4,4,4,5,5,3,3,4,4,5,5,Preparing for examinations,Lack of available materials,More access to library resources
+S0296,College of Engineering and Industrial Technology,BIT-WAFT,2nd Year,4,4,5,4,3,5,5,5,3,5,5,5,3,5,5,4,5,5,5,3,3,5,4,3,5,4,3,3,5,3,5,5,Reviewing lessons,Cost of resources,More digital resources
+S0297,College of Engineering and Industrial Technology,BSABE,2nd Year,3,4,4,4,3,4,4,3,4,3,3,3,3,2,4,3,3,3,4,3,3,3,4,4,4,3,4,3,4,5,5,3,Research,Limited internet access,Better internet access
+S0298,College of Engineering and Industrial Technology,BIT-ET,2nd Year,3,5,5,4,4,4,3,3,3,3,3,3,3,3,2,3,2,4,5,3,4,4,4,5,3,3,3,2,3,3,4,4,Learning new topics,Lack of available materials,More digital resources
+S0299,College of Arts and Sciences,BSAM,2nd Year,3,3,4,4,2,3,3,3,3,2,4,3,2,3,4,4,3,4,4,2,2,3,4,3,3,4,3,2,3,3,5,3,Research,Limited device availability,More access to library resources
+S0300,College of Teacher Education,BTLEd AFA,3rd Year,4,5,3,4,1,3,4,2,3,2,3,4,2,2,4,3,3,3,4,2,3,3,4,3,4,3,4,4,3,3,4,4,Completing assignments,Lack of available materials,No suggestion
